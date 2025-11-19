@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestión de fichas de mascotas</title>
+    <link href="styles.css" rel="stylesheet">
+    <link rel="script" href="script.js">
+</head>
+<body>
+    <h1>Gestión de mascotas</h1>
+    <section class="grid">
+        <div class="item-left">
+            <form id="form" method="post">
+                <label for="name">Nombre <span class="red">*</span></label>
+                <input id="name" type="text" required class="color-grey"/>
+                <div id="error-name" class="error"></div>
+
+                <label for="description">Descripción <span class="red">*</span></label>
+                <input id="description" type="text" required class="color-grey"/>
+                <div id="error-desc" class="error"></div>
+
+                <label for="img">URL de la imagen <span class="red">*</span></label>
+                <input id="img" type="url" placeholder="https://.../imagen.jpg" required class="color-grey"/>
+                <div id="error-img" class="error"></div>
+                
+                <label for="date">Fecha de nacimiento <span class="red">*</span></label>
+                <input id="date" type="date" required class="color-grey"/>
+                <div id="error-date" class="error"></div>
+                
+                <label for="price">Precio <span class="red">*</span></label>
+                <input id="price" type="number" min="0" required class="color-grey"/>
+                <div id="error-price" class="error"></div>
+
+                <label for="code">Código de mascota <span class="red">*</span></label>
+                <input id="code" type="text" placeholder="CAT123" maxlength="6" required class="color-grey"/>
+                <div id="error-code" class="error"></div>
+
+                <button type="submit" id="submit-btn" class="btn-submit">Agregar Mascota</button>
+
+            </form>
+        </div>
+
+        <div class="item-right">
+            <div class="container" id="container">
+                <div id="plantilla" class="plantilla">
+                    <h2 class="card-title">Card title</h2>
+                    <img src="mascotas-preferidas-espanoles.jpg" class="card-img-top" style="width: 17rem;">
+                    <p class="text card-description">Descripción</p>
+                    <p class="text card-code">Código</p>
+                    <p class="text card-date">Fecha de nacimiento</p>
+                    <p class="text card-price">Precio</p>
+                    <button class="btn edit">Editar</button>
+                    <button class="btn delete">Eliminar</button>
+                </div>
+            </div>
+        </div>
+    </section>
+    <script src="script.js"></script>
+    
+</body>
+</html>
